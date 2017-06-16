@@ -19,6 +19,7 @@ If you want, you can change main command and aliases for this command in *config
 | `remove <map-name>` | *Removes existing map*            | snakeparkour.admin.remove  |
 | `edit <map-name>`   | *Edit existing map*              | snakeparkour.editor.edit   |
 | `save`                    | *Saves the currently edited map* | snakeparkour.editor.save   |
+| `info [map-name]`       | *Displays information about map configuration*           | snakeparkour.player.join   |
 | `list`                    | *Displays list of all maps*      | snakeparkour.player.list   |
 | `join [map-name]`         | *Not supported yet :(*           | snakeparkour.player.join   |
 | `leave`                   | *Not supported yet :(*           | snakeparkour.player.leave  |
@@ -51,6 +52,6 @@ Make sure are you a map editor otherwise the command will not work.
 | `rewards list [type]`      | *Displays list of all rewards*     | snakeparkour.rewards.list    |
 
 ### See Also
-* [Permissions](https://github.com/Nicc0/Snake-Parkour/wiki/Permissions)
-* [How to create map](https://github.com/Nicc0/Snake-Parkour/wiki/Creating-Map-Guide)
+* [List of all Permissions](https://github.com/Nicc0/Snake-Parkour/wiki/Permissions)
+* [Creating Map Guide](https://github.com/Nicc0/Snake-Parkour/wiki/Creating-Map-Guide)
 
