@@ -17,7 +17,7 @@ If you want, you can change main command and aliases for this command in *config
 |:------------------------|:-------------------------------|:---------------------------|
 | `create <map-name>` | *Creating new map*               | snakeparkour.editor.create |
 | `remove <map-name>` | *Removes existing map*            | snakeparkour.admin.remove  |
-| `edit <map-name>`   | *Edit existing map*              | snakeparkour.editor.edit   |
+| `edit <map-name>`&nbsp;&nbsp;&nbsp;&nbsp;   | *Edit existing map*              | snakeparkour.editor.edit   |
 | `save`                    | *Saves the currently edited map* | snakeparkour.editor.save   |
 | `info [map-name]`       | *Displays information about map configuration*           | snakeparkour.player.join   |
 | `list`                    | *Displays list of all maps*      | snakeparkour.player.list   |
