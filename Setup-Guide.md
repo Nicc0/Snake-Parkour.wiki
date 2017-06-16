@@ -1,4 +1,4 @@
-<center><img alt="SnakeParkour Header" src="https://i.imgur.com/SMjiNii.png"></center>
+<center><img alt="SnakeParkour Header" src="http://i.imgur.com/wAjqlyi.png"></center>
 
 # Setup Guide
 
@@ -9,9 +9,9 @@
 5. You can edit messages.yml if you want.
 6. Enjoy :smiley: 
 
-Now you can create your first map, if you don't know how. [Click here]()!
+Now you can create your first map, if you don't know how. [Click here](./Creating-Map-Guide#how-to-create-map)!
 
 ### See also
 
-* [How to create map]()
-* [List of all commands]()
+* [Creating Map Guide](./Creating-Map-Guide)
+* [List of all Commands](./Commands)
