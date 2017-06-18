@@ -7,9 +7,9 @@
 3. Start server for creating default configurations.
 4. Configure the plugin according to your needs.
 5. You can edit messages.yml if you want.
-6. Enjoy :smiley: 
+6. Enjoy! :smiley: 
 
-Now you can create your first map, if you don't know how. [Click here](./Creating-Map-Guide#how-to-create-map)!
+Now you can create your first map. If you don't know how... [Click here](./Creating-Map-Guide#how-to-create-map)!
 
 ### See also
 
