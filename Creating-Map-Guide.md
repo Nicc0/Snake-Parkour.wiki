@@ -2,21 +2,21 @@
 
 ## How to create map?
 
-`<argument>` - Required.
+`<argument>` - Required.  
 `[argument]` - Optional.
 
 1. Create map using `/sp create <name>` command.
    * Now you are added to editors of the map.
    * The map has been preset by default, more [here](#default-presets).
 2. Get Bedrock block and build your path.
-   * Path must be connected both side.
+   * Path must be closed circuit (connected both side).
 3. Set path using `/sp set path` command.
    * You must stand on Bedrock block. Your position will be the starting point.
 4. If you want, you can change presets usings commands.
    * List of all edit commands available [here](./Commands#map-edit).
 5. Now you can save your map using `/sp save` command.
    * If everything goes fine, your map will be started.
-6. Enjoy to fun :smiley: 
+6. Enjoy the fun! :smiley: 
 
 ## How to combine two or more maps?
 
