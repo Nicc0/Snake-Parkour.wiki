@@ -17,7 +17,7 @@ If you want, you can change main command and aliases for this command in *config
 |:------------------------|:-----------------------------------------------|:--------------|
 | `create <map-name>`     | *Creating new map*                             | editor.create |
 | `remove <map-name>`     | *Removes existing map*                         | admin.remove  |
-| `edit <map-name>`       | *Edit existing map*                            | editor.edit   |
+| `edit <map-name>`       | *Allows to edit existing map*                  | editor.edit   |
 | `save`                  | *Saves the currently edited map*               | editor.save   |
 | `info [map-name]`       | *Displays information about map configuration* | player.join   |
 | `list`                  | *Displays list of all maps*                    | player.list   |
